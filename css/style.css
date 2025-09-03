@@ -1,0 +1,68 @@
+@font-face {
+    font-family: font-bold;
+    src: url(../fonts/Crimson_Text/CrimsonText-BoldItalic.ttf);
+    
+}
+
+@font-face{
+    font-family: font-light;
+    src: url(../fonts/static/Roboto-Black.ttf);
+}
+.font{
+ font-family: font-light;
+}body{
+    background-color: #F7ECDE;
+    height: 100vh;
+    
+}
+
+
+.book::after{
+    content: "";
+    width: 85%;
+    height: 20%;
+    position: absolute;
+    bottom:30%;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: -1;
+    background-color: #FEC260;
+    transition: height .5s;
+}
+.book:hover::after{
+   height: 30%;
+}
+.book{
+   font-family: font-bold; 
+   z-index: 0;
+}
+ 
+h2 {
+    border-top: 2px dotted black;
+    background: linear-gradient(to right, #3ca55c, #eed33a);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 25px;
+}
+
+.form-control:focus {
+    color: #212529;
+    background-color: #fff;
+    border-color: #d99c39;
+    outline: 0;
+    box-shadow: 0 0 0 0.25rem #fec26055;
+}
+.button{
+     padding-bottom: 30px;
+     border-bottom: 2px dotted black;
+}
+
+th{
+    padding: 10px;
+    
+}
+.custom-swal h3{
+     border-radius: 12px;
+     padding: 10px;
+     
+}

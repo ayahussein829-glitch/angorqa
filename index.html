@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boobmark</title>
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <section class="Bookmarker text-center">
+        <div class="container">
+            <h1 class="line book p-4 position-relative d-inline-block display-3 ">Bookmarker</h1>
+            <h2 class="font"> <i class="fa fa-bookmark my-5"></i>
+                Bookmark your favorite sites
+                <i class="fa fa-bookmark"></i>
+            </h2>
+
+            <div class="mb-3">
+                <label for="siteName" class="font form-label d-flex justify-content-start "><i
+                        class="fa-solid fa-book-bookmark me-2"></i>Site Name</label>
+                <input oninput="validateInputs(this)" type="text" class="form-control" id="siteName" placeholder="Boookmark Name">
+            </div>
+            <div class="mb-3">
+                <label for="website" class="font form-label d-flex justify-content-start pt-3"><i
+                        class="fa-solid fa-link me-2 "></i> Site URL</label>
+                <input oninput="validateInputs(this)" type="email" class="form-control" id="website" placeholder="Website URL">
+                <p id="alertMsg" class="alert alert-danger m-2 d-none">Wrongggg</p>
+            </div>
+            <div class="button d-flex justify-content-between">
+                <button onclick="addSite()" type="button" id="delete" class="line btn btn-dark px-5">submit</button>
+                <button onclick="" type="button" id="uppdate" class="line btn btn-outline-dark px-5 d-none">uppdate</button>
+                <input oninput="searchSite()" type="search" class="form-control w-25" id="searchInbut"  placeholder="search">
+            </div>
+
+              <table width="100%" class="mt-5 bg-white py-5">
+                <thead>
+                    <tr>
+                        <th>Index</th>
+                        <th>Website Name</th>
+                        <th>Visit</th>
+                        <th>Delete</th>
+                    </tr>
+                </thead>
+
+                <tbody id="bookmarkTable">
+                    <!-- <tr>
+                        <th></th>
+                        <th></th>
+                        <th> <a href="#" class="btn btn-success"> <i class="fa-solid fa-eye pe-4"></i> Visit</a> </th>
+                        <th><a href="#" class="btn btn-danger"> <i class="fa-solid fa-trash-can pe-4"></i> Delete</a>
+                        </th>
+                    </tr> -->
+
+                </tbody>
+
+            </table>
+        </div>
+    </section>
+    <!-- SWEET ALERT -->
+     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+     <!-- BOOTSTRAP JS -->
+      <script src="js/bootstrap.bundle.min.js"></script>
+      <!-- my file js -->
+
+    <script src="js/index.js"></script>
+</body>
+
+</html>
